@@ -1,109 +1,394 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#180f25">
-<title>A Little Universe Made for Rashi</title>
+<title>A Little Universe Made for Rashi ❤️</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
-:root{--night:#160f24;--night2:#241630;--pink:#f3a9c6;--rose:#d978a0;--gold:#e8c995;--cream:#fff4e9;--muted:#c8b6c9;--glass:rgba(255,255,255,.075)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% 0%,#48243e 0%,transparent 42%),radial-gradient(ellipse at 100% 40%,#302044 0%,transparent 40%),var(--night);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.28;background-image:radial-gradient(1px 1px at 20px 30px,#fff 99%,transparent),radial-gradient(1px 1px at 80px 90px,#fff 99%,transparent),radial-gradient(2px 2px at 150px 40px,#f3a9c6 99%,transparent);background-size:190px 140px;z-index:0}
-button{font:inherit;cursor:pointer}.wrap{width:min(1080px,92%);margin:auto;position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;color:var(--muted);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase}.brand{color:var(--gold);font-family:'Playfair Display';font-size:1.1rem;letter-spacing:0;text-transform:none}.pill{border:1px solid #ffffff2b;border-radius:99px;padding:8px 13px}.music-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid #f3a9c688;border-radius:99px;padding:9px 13px;background:#ffffff0b;color:var(--cream);font:600 .78rem DM Sans,sans-serif}.music-btn .dot{width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink)}.music-btn{border:1px solid #e8c99588;background:#ffffff0b;color:var(--cream);border-radius:99px;padding:9px 13px;font-size:.78rem;display:flex;align-items:center;gap:7px}.music-btn .dot{width:7px;height:7px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
-.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:55px 0 80px}.eyebrow{color:var(--gold);letter-spacing:.26em;text-transform:uppercase;font-size:.72rem}.hero h1{font:600 clamp(3.1rem,9vw,7.2rem)/.98 'Playfair Display';margin:22px 0;color:#fff0e8}.hero h1 em{color:var(--pink);font-weight:500}.hero p{max-width:570px;margin:20px auto;color:var(--muted);line-height:1.8}.btn{border:0;border-radius:99px;padding:14px 23px;background:linear-gradient(120deg,#f5bfd2,#e8c995);color:#2a1728;font-weight:700;box-shadow:0 9px 30px #d978a044;transition:.2s}.btn:hover{transform:translateY(-3px);box-shadow:0 14px 35px #d978a066}.btn.ghost{background:transparent;border:1px solid #f3a9c688;color:var(--cream);box-shadow:none}.hero .btn{margin-top:17px}.heart-orbit{font-size:2rem;color:var(--pink);animation:pulse 2.2s infinite;margin-top:26px}@keyframes pulse{50%{transform:scale(1.2);text-shadow:0 0 24px #f3a9c6}}
-section{padding:70px 0;border-top:1px solid #ffffff12}.section-head{text-align:center;margin-bottom:32px}.section-head h2{font:600 clamp(2.2rem,5vw,3.8rem) 'Playfair Display';margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}.gold{color:var(--gold)}.panel{background:linear-gradient(145deg,#ffffff12,#ffffff06);border:1px solid #ffffff1c;border-radius:26px;padding:clamp(20px,4vw,36px);box-shadow:0 18px 60px #0002;backdrop-filter:blur(10px)}.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}.unit{background:#ffffff0b;border:1px solid #ffffff14;border-radius:18px;padding:20px 8px;text-align:center}.unit strong{display:block;font:600 clamp(1.8rem,5vw,3rem) 'Playfair Display';color:var(--gold)}.unit span{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.note{text-align:center;max-width:720px;margin:auto;font:italic 1.35rem/1.8 'Playfair Display';color:#ffe7ed}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.game{min-height:190px;position:relative;overflow:hidden}.game .emoji{font-size:2rem}.game h3{font:600 1.5rem 'Playfair Display';margin:12px 0 7px}.game p{color:var(--muted);line-height:1.65;margin:0 0 18px}.game .btn{padding:10px 16px;font-size:.85rem}.wide{grid-column:1/-1}.game:after{content:"✦";position:absolute;right:22px;top:18px;color:#e8c99555;font-size:2rem}
-.question{padding:18px 0;border-bottom:1px solid #ffffff18}.question:last-child{border:0}.question h3{font-size:1rem;font-weight:600}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{background:#ffffff0b;border:1px solid #ffffff22;color:var(--cream);border-radius:99px;padding:10px 14px}.choice.selected{background:#f3a9c633;border-color:var(--pink);color:#fff}.feedback{color:var(--gold);min-height:24px;margin-top:15px}.gamebox{margin-top:18px;padding:20px;border-radius:18px;background:#100b1c77;border:1px solid #ffffff18}.envelopes{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.env{border:1px solid #f3a9c666;background:linear-gradient(145deg,#6a3455,#2a1b39);color:#ffe9f1;border-radius:15px;min-height:95px;font-size:1.8rem}.env:disabled{opacity:.45}.hidden-message{color:var(--cream);font:italic 1.15rem/1.7 'Playfair Display';margin-top:17px;min-height:55px}.wheel-wrap{display:grid;place-items:center;gap:18px}.wheel{width:min(270px,70vw);aspect-ratio:1;border-radius:50%;border:8px solid #e8c995;display:grid;place-items:center;background:conic-gradient(#9b5275 0 60deg,#432747 60deg 120deg,#b86d8c 120deg 180deg,#372343 180deg 240deg,#a85d7f 240deg 300deg,#4b2a4a 300deg);box-shadow:0 0 40px #d978a044;transition:transform 2s cubic-bezier(.15,.75,.2,1);font-size:3rem}.vault{display:grid;grid-template-columns:1fr auto;gap:12px}.vault input{min-width:0;background:#ffffff0b;border:1px solid #ffffff30;border-radius:99px;padding:13px 17px;color:white;font:inherit}.vault input::placeholder{color:#bdaebf}
-footer{text-align:center;padding:60px 0 80px;color:var(--muted)}footer .signature{font:italic 2rem 'Playfair Display';color:var(--pink);margin-top:14px}.modal{position:fixed;inset:0;background:#090611df;display:none;place-items:center;padding:18px;z-index:10}.modal.show{display:grid}.modal-card{width:min(600px,100%);max-height:85vh;overflow:auto;background:linear-gradient(145deg,#352039,#191226);border:1px solid #e8c99566;border-radius:25px;padding:28px;position:relative}.close{position:absolute;right:17px;top:14px;background:none;border:0;color:#fff;font-size:1.5rem}.modal-card h2{font:600 2rem 'Playfair Display';color:var(--gold);margin:4px 35px 18px 0}.modal-card p{color:var(--muted);line-height:1.7}.modal-card .btn{margin-top:12px}.spark{position:fixed;pointer-events:none;z-index:20;animation:float 1.8s ease-out forwards;font-size:20px}@keyframes float{to{transform:translateY(-130px) rotate(25deg);opacity:0}}
-@media(max-width:650px){.grid{grid-template-columns:1fr}.wide{grid-column:auto}.counter{grid-template-columns:repeat(2,1fr)}.envelopes{grid-template-columns:repeat(3,1fr)}.top{font-size:.65rem}.brand{font-size:1rem}.hero{min-height:75vh}.top>div:last-child{flex-wrap:wrap;justify-content:flex-end}.music-btn{font-size:.7rem;padding:8px 10px}}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --pink:#ff8eae;
+  --gold:#f5d49a;
+  --bg:#100d20;
+  --card:#21182e;
+  --text:#fff2f5;
+  --muted:#cbb8ca;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  background:radial-gradient(circle at top,#39213e 0%,#171126 45%,#0c0b18 100%);
+  min-height:100vh;
+}
+header{text-align:center;padding:65px 18px 35px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:11px;text-transform:uppercase}
+h1,h2,h3{font-family:'Playfair Display',serif}
+h1{font-size:clamp(38px,8vw,66px);margin:18px 0;color:#ffe0e9}
+.subtitle{color:var(--muted);max-width:520px;margin:auto;line-height:1.8}
+.heart{font-size:38px;margin:20px}
+.container{width:min(920px,92%);margin:auto}
+.section{margin:28px 0;padding:26px;border:1px solid #ffffff18;border-radius:22px;background:#ffffff09;box-shadow:0 15px 45px #0003}
+.section h2{color:var(--gold);margin-top:0;font-size:27px}
+.section p{color:var(--muted);line-height:1.8}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.counter div{background:#ffffff0c;border:1px solid #ffffff18;border-radius:15px;padding:16px 5px;text-align:center}
+.counter strong{display:block;font-size:clamp(24px,5vw,36px);color:var(--pink)}
+.counter span{font-size:11px;color:var(--muted)}
+button{
+  border:0;border-radius:30px;padding:12px 20px;
+  background:linear-gradient(120deg,#ff8eae,#e9b7c9);
+  color:#321a2b;font-weight:700;cursor:pointer;
+  margin:6px;font-family:inherit;transition:.2s;
+}
+button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+button.secondary{background:#ffffff12;color:#ffe6ed;border:1px solid #ffffff25}
+button:disabled{opacity:.5;cursor:not-allowed}
+.center{text-align:center}
+.letter-grid,.choice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.letter{background:#ffffff0b;border:1px solid #ffffff20;border-radius:15px;padding:18px;text-align:center;cursor:pointer}
+.letter:hover{background:#ffffff18}
+.result{padding:18px;background:#ffffff0b;border-radius:15px;margin-top:15px;color:#ffe3eb;line-height:1.8;min-height:45px}
+input{padding:13px;border-radius:12px;border:1px solid #ffffff30;background:#ffffff10;color:white;font-size:16px;width:min(250px,90%);text-align:center}
+input::placeholder{color:#cbb8ca}
+.quiz-question{font-size:19px;color:#ffe2eb;margin:18px 0}
+footer{text-align:center;padding:45px 15px 65px;color:var(--muted);line-height:2}
+footer strong{color:var(--pink);font-family:'Playfair Display',serif;font-size:22px}
+#musicStatus{font-size:12px;color:var(--muted)}
+hr{border:0;border-top:1px solid #ffffff18;margin:22px 0}
+@media(max-width:520px){
+ header{padding-top:45px}
+ .section{padding:20px}
+ .counter{grid-template-columns:repeat(2,1fr)}
+}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header class="top"><div class="brand">✦ The Rashi Archive</div><div style="display:flex;align-items:center;gap:9px"><div class="pill">A little universe • made with love</div><button class="music-btn" id="musicToggle" onclick="toggleMusic()"><span class="dot"></span><span id="musicLabel">Play our melody ♫</span></button></div></header>
-<main>
-<div class="hero">
-  <div>
-    <div class="eyebrow">For one very special person</div>
-    <h1>A universe<br><em>named Rashi.</em></h1>
-    <p>Some people make ordinary days feel magical. This little corner of the universe is for you — for our memories, our silly moments, and all the lovely chapters still waiting for us.</p>
-    <button class="btn" onclick="document.querySelector('#time').scrollIntoView({behavior:'smooth'})">Step into our little world ✨</button>
-    <div class="heart-orbit">♡ ✦ ♡</div>
+
+<header>
+  <div class="eyebrow">A little universe made just for you</div>
+  <div class="heart">💗</div>
+  <h1>For My Rashi</h1>
+  <p class="subtitle">
+    A tiny corner of the internet, filled with memories, little surprises,
+    silly games and all the words I sometimes find difficult to say.
+  </p>
+  <p style="color:var(--gold);margin-top:24px">✦ 6 July 2026 ✦</p>
+</header>
+
+<main class="container">
+
+<section class="section center">
+  <h2>Our Little Timeline ⏳</h2>
+  <p>Every moment since our beginning has its own little place in this universe.</p>
+  <div class="counter">
+    <div><strong id="days">0</strong><span>DAYS</span></div>
+    <div><strong id="hours">00</strong><span>HOURS</span></div>
+    <div><strong id="minutes">00</strong><span>MINUTES</span></div>
+    <div><strong id="seconds">00</strong><span>SECONDS</span></div>
   </div>
-</div>
+  <p id="counterMessage"></p>
+</section>
 
-<section id="time">
-  <div class="section-head"><div class="eyebrow">Since the beginning</div><h2>Every moment <span class="gold">counts.</span></h2><p>From 6 July 2026 — and every day after.</p></div>
-  <div class="panel">
-    <div class="note">“Five months down, countless little memories collected, and so many beautiful pages left to write.”</div>
-    <div class="counter">
-      <div class="unit"><strong id="days">000</strong><span>Days</span></div><div class="unit"><strong id="hours">00</strong><span>Hours</span></div><div class="unit"><strong id="mins">00</strong><span>Minutes</span></div><div class="unit"><strong id="secs">00</strong><span>Seconds</span></div>
-    </div>
-    <p style="text-align:center;color:var(--muted);margin:20px 0 0">A tiny reminder: the best part is making more memories together. ♡</p>
+<section class="section center">
+  <h2>A Little Music For You 🎹</h2>
+  <p>Press play for a soft, original piano-style melody made by this page.</p>
+  <button id="musicButton" onclick="toggleMusic()">▶ Play Our Music</button>
+  <p id="musicStatus">Music starts only when you press Play.</p>
+</section>
+
+<section class="section">
+  <h2>💌 Open When You...</h2>
+  <p>Pick a little envelope. There's a message waiting inside.</p>
+  <div class="letter-grid">
+    <div class="letter" onclick="openLetter(0)">🥺<br><b>Miss me</b></div>
+    <div class="letter" onclick="openLetter(1)">😔<br><b>Feel low</b></div>
+    <div class="letter" onclick="openLetter(2)">😡<br><b>Are angry</b></div>
+    <div class="letter" onclick="openLetter(3)">😂<br><b>Need a smile</b></div>
+    <div class="letter" onclick="openLetter(4)">💗<br><b>Need love</b></div>
+  </div>
+  <div class="result" id="letterResult">Your letter will appear here 💌</div>
+</section>
+
+<section class="section">
+  <h2>🧠 How Well Do You Know Us?</h2>
+  <p>Let's see how many answers you get right!</p>
+  <div id="quizArea">
+    <div class="quiz-question" id="question">Ready for a little quiz?</div>
+    <div id="answers"></div>
+    <div class="result" id="quizResult">Your score: 0</div>
+    <button onclick="nextQuestion()" id="nextButton">Start Quiz 💗</button>
   </div>
 </section>
 
-<section>
-  <div class="section-head"><div class="eyebrow">Little things, big feelings</div><h2>Our love <span class="gold">playground.</span></h2><p>Pick a game, unlock a note, and have a little fun.</p></div>
-  <div class="grid">
-    <article class="panel game"><div class="emoji">💌</div><h3>Open When You Miss Me</h3><p>Five tiny letters, each with a different reminder that you are appreciated.</p><button class="btn" onclick="openModal('letters')">Open the letters</button></article>
-    <article class="panel game"><div class="emoji">💗</div><h3>How Well Do You Know Us?</h3><p>A playful little quiz about our habits, memories and everyday magic.</p><button class="btn" onclick="openModal('quiz')">Play the quiz</button></article>
-    <article class="panel game"><div class="emoji">🎡</div><h3>Spin for Love</h3><p>Spin the wheel for a sweet question, a compliment or a tiny challenge.</p><button class="btn" onclick="openModal('wheel')">Spin the wheel</button></article>
-    <article class="panel game"><div class="emoji">🔐</div><h3>Unlock My Heart</h3><p>Crack the little clue to reveal a secret message waiting inside.</p><button class="btn" onclick="openModal('vault')">Unlock the surprise</button></article>
-    <article class="panel game wide"><div class="emoji">🌷</div><h3>This or That — Rashi Edition</h3><p>Choose what feels more like your kind of lovely day. No wrong answers, only cute discoveries.</p><button class="btn" onclick="openModal('thisthat')">Start choosing</button></article>
+<section class="section center">
+  <h2>🎡 Spin For Love</h2>
+  <p>Let's see what your little surprise is today.</p>
+  <div style="font-size:65px;margin:15px" id="wheel">💗</div>
+  <button onclick="spinLove()">Spin the Wheel</button>
+  <div class="result" id="spinResult">Your surprise is waiting...</div>
+</section>
+
+<section class="section center">
+  <h2>🔐 Unlock My Heart</h2>
+  <p>A little clue: our anniversary date, written as DDMM.</p>
+  <input id="secretCode" maxlength="4" inputmode="numeric" placeholder="Enter 4-digit code">
+  <br>
+  <button onclick="unlockHeart()">Unlock 💌</button>
+  <div class="result" id="unlockResult">A secret message is waiting here.</div>
+</section>
+
+<section class="section center">
+  <h2>💞 This or That?</h2>
+  <p>Choose your favourite. No wrong answers!</p>
+  <div id="thisOrThatQuestion" class="quiz-question">Ready?</div>
+  <div class="choice-grid">
+    <button class="secondary" id="choiceA" onclick="chooseThis(0)">Option A</button>
+    <button class="secondary" id="choiceB" onclick="chooseThis(1)">Option B</button>
   </div>
+  <div class="result" id="thisOrThatResult">Let's play!</div>
+  <button onclick="newChoice()">Next Question</button>
 </section>
 
-<section>
- <div class="section-head"><div class="eyebrow">A little note for you</div><h2>Seven things I <span class="gold">adore.</span></h2></div>
- <div class="panel">
-  <div class="question"><h3>01 — Your little ways of making a day brighter.</h3><p class="gold">02 — The smile that sneaks into ordinary conversations.</p><p>03 — The memories we keep adding to our story.</p><p class="gold">04 — Your unique way of being you.</p><p>05 — The silly jokes that become our own language.</p><p class="gold">06 — The small moments that turn into favourite memories.</p><p>07 — Simply having you as an important part of this chapter.</p></div>
-  <div class="note">“Tumhari presence se simple se din bhi thode special lagne lagte hain.”</div>
- </div>
+<section class="section">
+  <h2>🌷 Seven Little Things I Adore</h2>
+  <p>1. Your smile that can brighten an ordinary day.</p>
+  <p>2. The little things you do without even noticing.</p>
+  <p>3. The way you make simple moments memorable.</p>
+  <p>4. Your unique way of seeing the world.</p>
+  <p>5. The laughter we share.</p>
+  <p>6. The memories we keep making together.</p>
+  <p>7. Simply being you. 💗</p>
 </section>
 
-<section>
- <div class="section-head"><div class="eyebrow">A question just for you</div><h2>Tell me, <span class="gold">Rashi…</span></h2><p>Pick the answers that feel most like you.</p></div>
- <div class="panel" id="questions">
-  <div class="question"><h3>1. Which memory would you love to relive?</h3><div class="choices"><button class="choice">Our first proper conversation</button><button class="choice">A silly laughing moment</button><button class="choice">A sweet surprise</button><button class="choice">A peaceful late-night chat</button></div></div>
-  <div class="question"><h3>2. What makes you feel most appreciated?</h3><div class="choices"><button class="choice">Thoughtful little messages</button><button class="choice">Quality time</button><button class="choice">Remembering tiny details</button><button class="choice">A handwritten note</button></div></div>
-  <div class="question"><h3>3. Pick our next little adventure.</h3><div class="choices"><button class="choice">A long walk and talks</button><button class="choice">Trying a new café</button><button class="choice">A movie and snacks</button><button class="choice">A day full of surprises</button></div></div>
-  <div class="question"><h3>4. Describe our story in one word.</h3><div class="choices"><button class="choice">Magical</button><button class="choice">Unforgettable</button><button class="choice">Beautiful</button><button class="choice">Ours</button></div></div>
-  <div class="question"><h3>5. What should we collect more of?</h3><div class="choices"><button class="choice">Photos</button><button class="choice">Inside jokes</button><button class="choice">Little adventures</button><button class="choice">Heartfelt conversations</button></div></div>
-  <div class="feedback" id="answerFeedback">Choose your answers — every one is special. ♡</div>
- </div>
+<section class="section center">
+  <h2>One Last Little Message 💌</h2>
+  <p>
+    Rashi, I hope this little universe reminds you that you are appreciated.
+    Thank you for the conversations, the laughter, the memories and all
+    the little moments that make our story ours.
+  </p>
+  <p style="color:var(--gold)">Here's to many more beautiful memories together. ♾️</p>
 </section>
+
 </main>
-<footer><div class="eyebrow">End of this page, not of the story</div><div class="signature">Aapka Babygurlll 🥹💋🫂🪷</div><p>Made especially for Rashi • 6 December 2026</p></footer>
-</div>
 
-<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-card"><button class="close" onclick="closeModal()">×</button><div id="modalContent"></div></div></div>
+<footer>
+  Made with lots of love and little memories 🌸
+  <br><strong>Aapka Babygurlll 🥹💋🫂🪷</strong>
+</footer>
+
 <script>
+// RELATIONSHIP COUNTER
+const startDate = new Date(2026, 6, 6, 0, 0, 0);
 
-// Original, gentle instrumental melody made with Web Audio (no external song or lyrics).
-let audioCtx=null, musicOn=false, musicTimer=null, noteIndex=0, masterGain=null;
-const melody=[659.25,587.33,523.25,587.33,659.25,783.99,659.25,587.33,523.25,493.88,523.25,587.33,659.25,587.33,523.25,440.00];
-function playTone(freq, start, duration, volume, type='sine'){
-  const osc=audioCtx.createOscillator(), gain=audioCtx.createGain(), filter=audioCtx.createBiquadFilter();
-  osc.type=type;osc.frequency.setValueAtTime(freq,start);filter.type='lowpass';filter.frequency.setValueAtTime(1700,start);
-  gain.gain.setValueAtTime(0.0001,start);gain.gain.exponentialRampToValueAtTime(volume,start+.08);gain.gain.exponentialRampToValueAtTime(.0001,start+duration);
-  osc.connect(filter);filter.connect(gain);gain.connect(masterGain);osc.start(start);osc.stop(start+duration+.04);
-}
-function musicStep(){if(!musicOn||!audioCtx)return;const now=audioCtx.currentTime;const n=noteIndex%melody.length;playTone(melody[n],now,1.15,.105,'sine');if(n%4===0){const chords=[[261.63,329.63,392.00],[220.00,261.63,329.63],[174.61,220.00,261.63],[196.00,246.94,293.66]];const chord=chords[Math.floor(n/4)%4];chord.forEach((f,i)=>playTone(f,now+i*.035,2.8,.022,'triangle'));}noteIndex++;musicTimer=setTimeout(musicStep,720);}
-async function toggleMusic(){const btn=document.getElementById('musicToggle'),label=document.getElementById('musicLabel');if(!musicOn){try{audioCtx=audioCtx||new (window.AudioContext||window.webkitAudioContext)();await audioCtx.resume();masterGain=masterGain||audioCtx.createGain();masterGain.gain.cancelScheduledValues(audioCtx.currentTime);masterGain.gain.setValueAtTime(.62,audioCtx.currentTime);if(!masterGain.__connected){masterGain.connect(audioCtx.destination);masterGain.__connected=true;}musicOn=true;label.textContent='Pause melody ♪';btn.setAttribute('aria-label','Pause romantic melody');musicStep();}catch(e){label.textContent='Tap to retry melody';console.error('Audio playback error:',e);}}else{musicOn=false;clearTimeout(musicTimer);if(masterGain&&audioCtx){masterGain.gain.setTargetAtTime(.0001,audioCtx.currentTime,.12);}label.textContent='Play our melody ♫';btn.setAttribute('aria-label','Play romantic melody');}}
+function updateCounter(){
+  const now = new Date();
+  let diff = Math.max(0, now - startDate);
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const minutes = Math.floor((diff % 3600000) / 60000);
+  const seconds = Math.floor((diff % 60000) / 1000);
 
-const startDate = new Date(2026,6,6,0,0,0); // July 6, 2026 (months start at 0)
-function tick(){const now=Date.now();const diff=Math.max(0,now-startDate.getTime());const values={days:Math.floor(diff/86400000),hours:Math.floor(diff/3600000)%24,mins:Math.floor(diff/60000)%60,secs:Math.floor(diff/1000)%60};for(const [id,value] of Object.entries(values)){const el=document.getElementById(id);if(el)el.textContent=String(value).padStart(id==='days'?3:2,'0');}}
-tick();window.setInterval(tick,1000);
-document.querySelectorAll('.choices').forEach(group=>group.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{group.querySelectorAll('.choice').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');document.getElementById('answerFeedback').textContent='Answer saved in this little moment. ♡'})));
-const modal=document.getElementById('modal'),content=document.getElementById('modalContent');
-function openModal(type){modal.classList.add('show');
-if(type==='letters'){content.innerHTML=`<div class="eyebrow">Five little envelopes</div><h2>Open one, Rashi. 💌</h2><p>Choose whichever letter is calling your name.</p><div class="envelopes">${['♡','✦','🌷','💗','✨'].map((x,i)=>`<button class="env" onclick="letter(${i},this)">${x}</button>`).join('')}</div><div class="hidden-message" id="letterText">A little message is waiting for you…</div>`}
-if(type==='quiz'){let qs=[['What would make a simple day memorable?',['A thoughtful message','A shared laugh','A little adventure','A calm conversation']],['Which tiny thing matters most?',['Being heard','Being remembered','Being encouraged','Being surprised']],['Choose a memory keeper.',['A photo','A voice note','A handwritten note','An inside joke']],['Pick a perfect little plan.',['Walk and talk','Dessert date','Movie night','Explore somewhere new']],['What should our story have more of?',['Laughter','Kindness','New memories','Honest talks']]];content.innerHTML='<div class="eyebrow">No marks, only smiles</div><h2>How well do you know us?</h2>'+qs.map((q,i)=>`<div class="question"><h3>${i+1}. ${q[0]}</h3><div class="choices">${q[1].map(a=>`<button class="choice" onclick="pickQuiz(this)">${a}</button>`).join('')}</div></div>`).join('')+'<button class="btn" onclick="quizDone()">Finish my quiz ✨</button><div class="feedback" id="quizFeedback"></div>'}
-if(type==='wheel'){content.innerHTML=`<div class="eyebrow">A tiny spin of sweetness</div><h2>Spin for Love 🎡</h2><div class="wheel-wrap"><div class="wheel" id="wheel">♡</div><button class="btn" onclick="spinWheel()">Spin the wheel</button><div class="hidden-message" id="wheelText">Let's see what your little surprise is…</div></div>`}
-if(type==='vault'){content.innerHTML=`<div class="eyebrow">A little secret</div><h2>Unlock my heart 🔐</h2><p>Clue: the day our story began — write it as DDMM.</p><div class="vault"><input id="pass" inputmode="numeric" placeholder="Enter the four digits"><button class="btn" onclick="unlock()">Unlock</button></div><div class="hidden-message" id="vaultText"></div>`}
-if(type==='thisthat'){let pairs=[['A handwritten letter 💌','A surprise voice note 🎧'],['A long walk 🌙','A cosy movie night 🍿'],['A photo memory 📸','A silly inside joke 😂'],['A planned date 🌷','A spontaneous adventure ✨'],['A heartfelt compliment 💗','A thoughtful little gift 🎁']];let i=0;content.innerHTML=`<div class="eyebrow">Choose what feels like you</div><h2>This or That 🌷</h2><div id="pairQuestion" class="note" style="font-size:1.2rem;margin:20px 0">Pick your favourite…</div><div class="choices" id="pairChoices"></div><div class="feedback" id="pairProgress"></div>`;showPair()}
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent = String(hours).padStart(2,"0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2,"0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2,"0");
+  document.getElementById("counterMessage").textContent =
+    now < startDate ? "Our countdown is getting closer 💗" : "And our story keeps growing... ♾️";
 }
-function closeModal(){modal.classList.remove('show')}
-const letters=['If today feels a little heavy, I hope you remember how appreciated you are. You deserve gentle days and genuine smiles. ♡','If you miss me, remember the little laughs, the random talks and all the memories still waiting for us. 💗','If you need a reminder: you do not have to be perfect to be wonderful. Being yourself is already lovely. 🌷','If you are having a big day, I am cheering for you. Take it one step at a time. ✨','If you reached this last l
+updateCounter();
+setInterval(updateCounter,1000);
+
+// LETTERS
+const letters = [
+  "If you're missing me, remember that distance or a busy day cannot erase the little memories we've made. Think of one of our happiest moments and keep that smile. 💗",
+  "If today feels difficult, take a breath and be kind to yourself. You don't have to have everything figured out right now. You deserve peaceful and happy days. 🌷",
+  "If you're angry, let's take a moment and listen to each other. We may not always agree, but understanding each other matters. 💌",
+  "If you need a smile, remember all the silly conversations, random jokes and little moments that made us laugh. Sending you a pocket full of smiles! 😂",
+  "If you need a reminder that you're appreciated: you matter, your feelings matter, and I'm grateful for the memories we share. 💗"
+];
+function openLetter(i){
+  document.getElementById("letterResult").textContent = letters[i];
+}
+
+// QUIZ
+const questions = [
+  {q:"Which date marks our anniversary?",a:["6 July","5 July","6 June"],correct:0},
+  {q:"What is this little website made for?",a:["A school project","Rashi","A shopping page"],correct:1},
+  {q:"What does our story deserve?",a:["Kindness and care","Arguments only","No memories"],correct:0},
+  {q:"What is our anniversary code?",a:["0507","0607","0706"],correct:1},
+  {q:"What should we keep making?",a:["Beautiful memories","Excuses","Worries"],correct:0}
+];
+let qIndex = -1;
+let score = 0;
+let answered = false;
+
+function nextQuestion(){
+  if(qIndex >= 0 && !answered) return;
+  qIndex++;
+  if(qIndex >= questions.length){
+    document.getElementById("question").textContent = "Quiz completed! 💗";
+    document.getElementById("answers").innerHTML = "";
+    document.getElementById("quizResult").textContent =
+      "Your final score: " + score + " / " + questions.length + " 🌸";
+    document.getElementById("nextButton").textContent = "Play Again";
+    qIndex = -1;
+    score = 0;
+    answered = true;
+    return;
+  }
+  answered = false;
+  const q = questions[qIndex];
+  document.getElementById("question").textContent = q.q;
+  document.getElementById("quizResult").textContent = "Score: " + score;
+  document.getElementById("nextButton").textContent = "Next Question";
+  document.getElementById("answers").innerHTML = "";
+  q.a.forEach((answer,i)=>{
+    const b = document.createElement("button");
+    b.className = "secondary";
+    b.textContent = answer;
+    b.onclick = ()=>answerQuestion(i);
+    document.getElementById("answers").appendChild(b);
+  });
+}
+function answerQuestion(i){
+  if(answered) return;
+  answered = true;
+  const correct = questions[qIndex].correct;
+  if(i === correct){
+    score++;
+    document.getElementById("quizResult").textContent = "Correct! You know us well! 💗 Score: " + score;
+  } else {
+    document.getElementById("quizResult").textContent = "Nice try! The answer was: " + questions[qIndex].a[correct] + " 🌷";
+  }
+}
+
+// SPIN THE WHEEL
+const surprises = [
+  "A virtual bouquet just for you 🌸",
+  "One big smile, coming your way! 😊",
+  "A little reminder: you're appreciated 💗",
+  "A memory worth smiling about 🥹",
+  "A pocket full of hugs 🫂",
+  "A wish for a beautiful day 🌷"
+];
+function spinLove(){
+  const wheel = document.getElementById("wheel");
+  const result = document.getElementById("spinResult");
+  wheel.textContent = "💫";
+  result.textContent = "Spinning...";
+  setTimeout(()=>{
+    wheel.textContent = "💗";
+    result.textContent = surprises[Math.floor(Math.random()*surprises.length)];
+  },700);
+}
+
+// SECRET UNLOCK
+function unlockHeart(){
+  const code = document.getElementById("secretCode").value.trim();
+  const result = document.getElementById("unlockResult");
+  if(code === "0607"){
+    result.textContent = "Unlocked! 💗 Our story began on 6 July 2026. Here's to every little memory still waiting to be made. ♾️";
+  } else {
+    result.textContent = "Not quite! Try the anniversary date in DDMM format. 💌";
+  }
+}
+
+// THIS OR THAT
+const choices = [
+  ["Long phone calls 📞","Cute messages 💌"],
+  ["Sunset together 🌅","A rainy day ☔"],
+  ["A surprise gift 🎁","A handwritten note ✍️"],
+  ["Movie night 🍿","Long walks 🌷"],
+  ["Silly jokes 😂","Deep conversations 💗"]
+];
+let choiceIndex = -1;
+function newChoice(){
+  choiceIndex = (choiceIndex+1)%choices.length;
+  document.getElementById("thisOrThatQuestion").textContent = "What would you choose?";
+  document.getElementById("choiceA").textContent = choices[choiceIndex][0];
+  document.getElementById("choiceB").textContent = choices[choiceIndex][1];
+  document.getElementById("thisOrThatResult").textContent = "Make your choice! 💗";
+}
+function chooseThis(i){
+  if(choiceIndex < 0) newChoice();
+  document.getElementById("thisOrThatResult").textContent =
+    "You chose: " + choices[choiceIndex][i] + " 💗";
+}
+newChoice();
+
+// ORIGINAL WEB AUDIO MELODY
+let audioContext = null;
+let masterGain = null;
+let musicTimer = null;
+let noteIndex = 0;
+let musicPlaying = false;
+
+const melody = [
+  [261.63,329.63,392.00],
+  [293.66,349.23,440.00],
+  [261.63,329.63,392.00],
+  [220.00,293.66,349.23],
+  [246.94,329.63,392.00],
+  [293.66,349.23,440.00],
+  [261.63,329.63,392.00],
+  [220.00,261.63,329.63]
+];
+
+function playChord(){
+  if(!audioContext || !musicPlaying) return;
+  const chord = melody[noteIndex % melody.length];
+  const now = audioContext.currentTime;
+  chord.forEach((freq,i)=>{
+    const osc = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+    osc.type = "sine";
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.0001,now);
+    gain.gain.exponentialRampToValueAtTime(i===0 ? 0.045 : 0.018,now+0.08);
+    gain.gain.exponentialRampToValueAtTime(0.0001,now+1.1);
+    osc.connect(gain);
+    gain.connect(masterGain);
+    osc.start(now);
+    osc.stop(now+1.15);
+  });
+  noteIndex++;
+}
+
+async function toggleMusic(){
+  const button = document.getElementById("musicButton");
+  const status = document.getElementById("musicStatus");
+
+  if(!audioContext){
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if(!AudioCtx){
+      status.textContent = "This browser does not support background music.";
+      return;
+    }
+    audioContext = new AudioCtx();
+    masterGain = audioContext.createGain();
+    masterGain.gain.value = 0.8;
+    masterGain.connect(audioContext.destination);
+  }
+
+  if(!musicPlaying){
+    await audioContext.resume();
+    musicPlaying = true;
+    playChord();
+    musicTimer = setInterval(playChord,850);
+    button.textContent = "Ⅱ Pause Music";
+    status.textContent = "Playing your little melody 🎹";
+  } else {
+    musicPlaying = false;
+    clearInterval(musicTimer);
+    button.textContent = "▶ Play Our Music";
+    status.textContent = "Music paused. Press play whenever you like.";
+  }
+}
+</script>
+</body>
+</html>
